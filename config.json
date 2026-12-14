@@ -1,0 +1,16 @@
+{
+  "highscore_filename": "highscore.json",
+  "levels": [
+    {"width": 9, "height": 10, "seed": 42},
+    {"width": 11, "height": 11},
+    {"width": 12, "height": 12},
+    {"width": 13, "height": 13, "seed": 42},
+    {"width": 20, "height": 20}
+  ],
+  "lives": 3,
+  "pacgum": 10,
+  "points_per_pacgum": 10,
+  "points_per_super_pacgum": 50,
+  "points_per_ghost": 200,
+  "level_max_time": 90
+}
